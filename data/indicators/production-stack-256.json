@@ -1,6 +1,6 @@
 {
   "metrics": ["rps","avg_latency_ms","p50_latency_ms","p99_latency_ms","p99_9_latency_ms","cpu_pct","cpu_per_req_us","memory_bytes","bandwidth_bps","input_bw_bps","reconnects","status_2xx","status_3xx","status_4xx","status_5xx"],
-  "frameworks": ["aspnet-minimal + nginx","fulmine.js","vanilla-epoll","morojs","tako","libuvcpp","anole","cnetmod","plod","roadrunner","trillium","trillium-tuned"],
+  "frameworks": ["aspnet-minimal + nginx","fulmine.js","vanilla-epoll","morojs","tako","libuvcpp","anole","cnetmod","plod","roadrunner","trillium","trillium-tuned","mojo-http + nginx"],
   "days": [
     ["2026-04-17T13:36:12.0000000+00:00",[[0,228290,20.13,null,20.13,null,5293.3,null,1610612736,2370000000,null,0,1150582,0,0,0]],[]],
     ["2026-06-13T22:49:01.0000000+00:00",[],[]],
@@ -28,6 +28,7 @@
     ["2026-11-13T23:53:32.0000000+00:00",[[9,226919,21.07,null,123.84,null,5595.3,null,1610612736,2190000000,null,0,1141403,0,0,0],[10,15537,246.69,null,1040,null,1103,null,1181116006,160240000,null,0,78155,0,0,0],[11,17552,216.14,null,940.63,null,1141.5,null,1395864371,178980000,null,0,88467,0,0,0]],[]],
     ["2026-11-21T22:50:14.0000000+00:00",[[3,121742,34.44,null,1170,null,3031.4,null,3221225472,1320000000,null,0,611148,0,0,0],[4,54205,77.48,null,223.21,null,3206.2,null,1051721728,520740000,null,0,272425,0,0,0]],[]],
     ["2026-11-22T23:11:24.0000000+00:00",[],[]],
-    ["2026-11-26T22:55:21.0000000+00:00",[[6,112948,24.35,null,77.61,null,2852.4,null,1395864371,1230000000,null,0,568009,0,0,0]],[]]
+    ["2026-11-26T22:55:21.0000000+00:00",[[6,112948,24.35,null,77.61,null,2852.4,null,1395864371,1230000000,null,0,568009,0,0,0]],[]],
+    ["2026-11-30T23:44:51.0000000+00:00",[[0,233306,19.11,null,78.85,null,4647.8,null,1503238553,2500000000,null,0,1173220,0,0,0],[12,207393,18.38,null,51.92,null,3943.5,null,1288490188,2250000000,null,0,1042982,0,0,0],[3,120904,34.76,null,95.6,null,3122.3,null,2254857830,1310000000,null,0,609162,0,0,0]],[]]
   ]
 }
