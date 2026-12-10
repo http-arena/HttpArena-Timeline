@@ -60,6 +60,10 @@ Indicator files are field logs: one entry per UTC day on which the test's result
 }
 ```
 
+## API
+
+The timeline's data is also served as JSON for use elsewhere, at [timeline.http-arena.com/api/](https://timeline.http-arena.com/api/) (OpenAPI, browsable with Scalar): the frameworks and tests, a framework's results on a test through time, every framework's newest result on a test, and the indicators as the SPA computes them, for any type filter and scope. It reads the data published with the site, so it is up to date with every deployment; its code lives in the lambda the site is published to, not in this repository.
+
 ## Running the import locally
 
 ```bash
