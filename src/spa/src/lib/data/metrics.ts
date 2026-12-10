@@ -3,6 +3,8 @@ export interface MetricConfig {
   label: string
   scale: string
   group: string
+  /** The base tests that report it (see splitTest); every test where left out. */
+  tests?: string[]
 }
 
 export const METRIC_GROUPS = ['Throughput', 'Latency', 'Resources', 'Responses']
@@ -11,13 +13,22 @@ export const METRIC_CONFIGS: MetricConfig[] = [
   { key: 'rps',              label: 'RPS',             scale: 'rps',   group: 'Throughput' },
   { key: 'bandwidth_bps',    label: 'Bandwidth',       scale: 'bps',   group: 'Throughput' },
   { key: 'input_bw_bps',     label: 'Input bandwidth', scale: 'bps',   group: 'Throughput' },
+  // uneven-con measures twice: every connection busy ("even"), then only those of two of the
+  // server's CPUs. The row's own rps, CPU and latency are the second window's.
+  { key: 'even_rps',         label: 'Even RPS',        scale: 'rps',   group: 'Throughput', tests: ['uneven-con'] },
+  { key: 'skew_ratio',       label: 'Skewed / even',   scale: 'ratio', group: 'Throughput', tests: ['uneven-con'] },
+  // The ramp's last step that passed: what CON-1M and CON-1M-TLS score first.
+  { key: 'connections_reached', label: 'Connections held', scale: 'count', group: 'Throughput', tests: ['connections-1m', 'connections-1m-tls'] },
   { key: 'avg_latency_ms',   label: 'Avg latency',     scale: 'ms',    group: 'Latency' },
   { key: 'p50_latency_ms',   label: 'P50 latency',     scale: 'ms',    group: 'Latency' },
   { key: 'p99_latency_ms',   label: 'P99 latency',     scale: 'ms',    group: 'Latency' },
   { key: 'p99_9_latency_ms', label: 'P99.9 latency',   scale: 'ms',    group: 'Latency' },
+  { key: 'even_p99_latency_ms', label: 'Even P99 latency', scale: 'ms', group: 'Latency', tests: ['uneven-con'] },
   { key: 'cpu_pct',          label: 'CPU',             scale: 'pct',   group: 'Resources' },
   { key: 'cpu_per_req_us',   label: 'CPU per request', scale: 'us',    group: 'Resources' },
   { key: 'memory_bytes',     label: 'Memory',          scale: 'bytes', group: 'Resources' },
+  { key: 'even_cpu_pct',     label: 'Even CPU',        scale: 'pct',   group: 'Resources', tests: ['uneven-con'] },
+  { key: 'even_cpu_per_req_us', label: 'Even CPU per request', scale: 'us', group: 'Resources', tests: ['uneven-con'] },
   { key: 'status_2xx',       label: '2xx responses',   scale: 'count', group: 'Responses' },
   { key: 'status_3xx',       label: '3xx responses',   scale: 'count', group: 'Responses' },
   { key: 'status_4xx',       label: '4xx responses',   scale: 'count', group: 'Responses' },
@@ -27,6 +38,12 @@ export const METRIC_CONFIGS: MetricConfig[] = [
 
 export const METRIC_BY_KEY = Object.fromEntries(METRIC_CONFIGS.map(m => [m.key, m]))
 
+/** Whether a test reports the metric: one without a list of tests, or one listing the test's base. */
+export function offersMetric(test: string, key: string): boolean {
+  const tests = METRIC_BY_KEY[key]?.tests
+  return !tests || tests.includes(test.replace(/-\d+$/, ''))
+}
+
 export const SCALE_LABEL: Record<string, string> = {
   rps:   'req/s',
   ms:    'ms',
@@ -35,6 +52,7 @@ export const SCALE_LABEL: Record<string, string> = {
   bytes: 'bytes',
   bps:   'bytes/s',
   count: 'count',
+  ratio: 'ratio',
 }
 
 export function formatValue(scale: string, v: number): string {
@@ -57,6 +75,8 @@ export function formatValue(scale: string, v: number): string {
       if (v >= 1e6) return `${(v / 1e6).toFixed(0)} MB/s`
       if (v >= 1e3) return `${(v / 1e3).toFixed(0)} KB/s`
       return `${v} B/s`
+    case 'ratio':
+      return trim(v)
     case 'count':
       return v >= 1e6 ? `${(v / 1e6).toFixed(1)}M` : v >= 1e3 ? `${(v / 1e3).toFixed(0)}K` : `${Math.round(v)}`
     default:

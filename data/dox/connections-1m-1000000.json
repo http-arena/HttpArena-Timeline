@@ -51,7 +51,8 @@
         "target_rate": 250000,
         "rate_ratio": 0.9998,
         "connections_open": 1000000,
-        "window_connect_errors": 0
+        "window_connect_errors": 0,
+        "connections_reached": 1000000
       }
     ],
     [
@@ -78,7 +79,8 @@
         "target_rate": 250000,
         "rate_ratio": 0.9998,
         "connections_open": 1000000,
-        "window_connect_errors": 0
+        "window_connect_errors": 0,
+        "connections_reached": 1000000
       }
     ]
   ]

@@ -99,6 +99,12 @@ const TEST_METRIC_DEFAULTS: { match: (test: string) => boolean; metrics: string[
     match: t => t.startsWith('connections-'),
     metrics: ['cpu_per_req_us', 'memory_bytes'],
   },
+  {
+    // Scored on rps like baseline, but that is the skewed window's; the even one beside it
+    // shows what was lost when the load concentrated on two CPUs.
+    match: t => t.startsWith('uneven-con-'),
+    metrics: ['rps', 'even_rps'],
+  },
 ]
 
 export function defaultMetricsForTest(test: string): string[] {

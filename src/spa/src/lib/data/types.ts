@@ -26,6 +26,14 @@ export interface Metrics {
   rate_ratio?: number
   connections_open?: number
   window_connect_errors?: number
+  /** CON-1M and CON-1M-TLS: the connections the ramp held. */
+  connections_reached?: number
+  // uneven-con only: the window with every connection busy, and the second rps over its rps.
+  even_rps?: number
+  even_cpu_pct?: number
+  even_cpu_per_req_us?: number
+  even_p99_latency_ms?: number
+  skew_ratio?: number
 }
 
 export interface TimelineFile {
