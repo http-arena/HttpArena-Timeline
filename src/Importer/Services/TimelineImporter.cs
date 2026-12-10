@@ -255,7 +255,13 @@ public class TimelineImporter(string repoPath, string outputPath, string startin
             TargetRate:           D("target_rate"),
             RateRatio:            D("rate_ratio"),
             ConnectionsOpen:      N("connections_open"),
-            WindowConnectErrors:  N("window_connect_errors")
+            WindowConnectErrors:  N("window_connect_errors"),
+            ConnectionsReached:   N("connections_reached"),
+            EvenRps:              N("even_rps"),
+            EvenCpuPct:           ValueParser.ParseCpuPct(S("even_cpu")),
+            EvenCpuPerReqUs:      D("even_cpu_per_req_us"),
+            EvenP99LatencyMs:     ValueParser.ParseLatencyMs(S("even_p99_latency")),
+            SkewRatio:            D("skew_ratio")
         );
     }
 
@@ -427,6 +433,12 @@ public class TimelineImporter(string repoPath, string outputPath, string startin
         WriteIfPresent(w, "rate_ratio",            m.RateRatio);
         WriteIfPresent(w, "connections_open",      m.ConnectionsOpen);
         WriteIfPresent(w, "window_connect_errors", m.WindowConnectErrors);
+        WriteIfPresent(w, "connections_reached",   m.ConnectionsReached);
+        WriteIfPresent(w, "even_rps",              m.EvenRps);
+        WriteIfPresent(w, "even_cpu_pct",          m.EvenCpuPct);
+        WriteIfPresent(w, "even_cpu_per_req_us",   m.EvenCpuPerReqUs);
+        WriteIfPresent(w, "even_p99_latency_ms",   m.EvenP99LatencyMs);
+        WriteIfPresent(w, "skew_ratio",            m.SkewRatio);
         w.WriteEndObject();
     }
 

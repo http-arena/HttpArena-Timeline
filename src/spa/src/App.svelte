@@ -11,6 +11,7 @@
   import { loadIndex } from './lib/data/loader'
   import { CATEGORIES, profileOf, splitTest, formatConnections } from './lib/data/categories'
   import { passesTypeFilter } from './lib/data/classification'
+  import { offersMetric } from './lib/data/metrics'
   import { theme, toggleTheme } from './lib/stores/theme'
   import { selectedTest, selectedFrameworks, selectedIndicators, selectedRange, selectedResolution, typeFilter, selectedMetrics, metricsTouched, defaultMetricsForTest, syncUrl } from './lib/stores/selection'
   import type { DataIndex } from './lib/data/types'
@@ -36,6 +37,13 @@
   // reverts to RPS.
   $: if (mounted && !$metricsTouched) {
     selectedMetrics.set(defaultMetricsForTest($selectedTest))
+  }
+
+  // Metrics only some tests report (uneven-con's even window) go when the test does not;
+  // the test's defaults take over if none is left.
+  $: if (mounted && $metricsTouched && $selectedMetrics.some(m => !offersMetric($selectedTest, m))) {
+    const kept = $selectedMetrics.filter(m => offersMetric($selectedTest, m))
+    selectedMetrics.set(kept.length ? kept : defaultMetricsForTest($selectedTest))
   }
 
   // Tests by category, for the phone layout's test picker (the sidebar is hidden there).

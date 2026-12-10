@@ -120,6 +120,14 @@ The importer picks up new tests automatically once they are active on HttpArena 
 3. If HttpArena scores the test on something other than throughput, give it default metrics in `TEST_METRIC_DEFAULTS` (`src/spa/src/lib/stores/selection.ts`).
 4. Re-run the importer. Keep `categories.ts` and `data/index.json` in agreement — every test in one should appear in the other.
 
+A test often brings fields of its own on the row (uneven-con's `even_rps` and `skew_ratio`, CON-1M's `connections_reached`). Those **do** need code, or the importer drops them:
+
+1. Parse them in `MetricsEntry` and `TimelineImporter` (`ParseMetrics`, `WriteMetrics`), in the units the SPA uses (`_ms`, `_pct`, `_bytes`); a field without a value is left out as always.
+2. Add them to `IndicatorBuilder.Metrics` as optional: a field log names its columns in `metrics` and every reader looks them up by name, so an optional metric is a column only of the logs whose rows have it, and the other tests' logs stay as they are.
+3. Add them to `METRIC_CONFIGS` (`src/spa/src/lib/data/metrics.ts`) with `tests` set to the base tests that report them, so the metric picker offers them there only (a metric picked by hand goes when the test changes to one without it), and to `Metrics` in `types.ts`.
+
+A test that has run once is a single moment; the chart gives it half a day either side and shows indicator points instead of step lines until there is a second.
+
 ## SPA
 
 The SPA is a website with technology of your choice that uses the data in `./data` to display graphs per selected framework and test. There might be multiple functions and sections

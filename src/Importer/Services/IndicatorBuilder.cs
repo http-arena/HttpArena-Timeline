@@ -33,24 +33,33 @@ public sealed class IndicatorBuilder(Func<string, string> languageOf)
 
     public const string AllScope = "all";
 
-    // Recorded metrics; keys match the per-framework files and the SPA's metric list.
-    private static readonly (string Key, Func<MetricsEntry, double?> Get)[] Metrics =
+    // Recorded metrics; keys match the per-framework files and the SPA's metric list. A log
+    // names its columns in "metrics", and readers look them up by name: the optional ones -
+    // reported by one or two tests - are columns only of the logs whose rows have them, so
+    // every other test's log stays as it was.
+    private static readonly (string Key, Func<MetricsEntry, double?> Get, bool Optional)[] Metrics =
     [
-        ("rps",              m => m.Rps),
-        ("avg_latency_ms",   m => m.AvgLatencyMs),
-        ("p50_latency_ms",   m => m.P50LatencyMs),
-        ("p99_latency_ms",   m => m.P99LatencyMs),
-        ("p99_9_latency_ms", m => m.P999LatencyMs),
-        ("cpu_pct",          m => m.CpuPct),
-        ("cpu_per_req_us",   m => m.CpuPerReqUs),
-        ("memory_bytes",     m => m.MemoryBytes),
-        ("bandwidth_bps",    m => m.BandwidthBytesPerSec),
-        ("input_bw_bps",     m => m.InputBwBytesPerSec),
-        ("reconnects",       m => m.Reconnects),
-        ("status_2xx",       m => m.Status2xx),
-        ("status_3xx",       m => m.Status3xx),
-        ("status_4xx",       m => m.Status4xx),
-        ("status_5xx",       m => m.Status5xx),
+        ("rps",                 m => m.Rps,                  false),
+        ("avg_latency_ms",      m => m.AvgLatencyMs,         false),
+        ("p50_latency_ms",      m => m.P50LatencyMs,         false),
+        ("p99_latency_ms",      m => m.P99LatencyMs,         false),
+        ("p99_9_latency_ms",    m => m.P999LatencyMs,        false),
+        ("cpu_pct",             m => m.CpuPct,               false),
+        ("cpu_per_req_us",      m => m.CpuPerReqUs,          false),
+        ("memory_bytes",        m => m.MemoryBytes,          false),
+        ("bandwidth_bps",       m => m.BandwidthBytesPerSec, false),
+        ("input_bw_bps",        m => m.InputBwBytesPerSec,   false),
+        ("reconnects",          m => m.Reconnects,           false),
+        ("status_2xx",          m => m.Status2xx,            false),
+        ("status_3xx",          m => m.Status3xx,            false),
+        ("status_4xx",          m => m.Status4xx,            false),
+        ("status_5xx",          m => m.Status5xx,            false),
+        ("connections_reached", m => m.ConnectionsReached,   true),
+        ("even_rps",            m => m.EvenRps,              true),
+        ("even_cpu_pct",        m => m.EvenCpuPct,           true),
+        ("even_cpu_per_req_us", m => m.EvenCpuPerReqUs,      true),
+        ("even_p99_latency_ms", m => m.EvenP99LatencyMs,     true),
+        ("skew_ratio",          m => m.SkewRatio,            true),
     ];
 
     private static readonly JsonWriterOptions CompactOptions = new()
@@ -237,11 +246,16 @@ public sealed class IndicatorBuilder(Func<string, string> languageOf)
             }
         }
 
+        // the columns: every metric that is not optional, and the optional ones some row has
+        var columns = Enumerable.Range(0, Metrics.Length)
+            .Where(i => !Metrics[i].Optional || days.Any(day => day.Set.Any(row => row.Values[i].HasValue)))
+            .ToArray();
+
         var sb = new StringBuilder();
         sb.Append("{\n  \"metrics\": ").Append(Json(w =>
         {
             w.WriteStartArray();
-            foreach (var (key, _) in Metrics) w.WriteStringValue(key);
+            foreach (var i in columns) w.WriteStringValue(Metrics[i].Key);
             w.WriteEndArray();
         }));
         sb.Append(",\n  \"frameworks\": ").Append(Json(w =>
@@ -265,7 +279,7 @@ public sealed class IndicatorBuilder(Func<string, string> languageOf)
                 {
                     w.WriteStartArray();
                     w.WriteNumberValue(frameworkIndex[fw]);
-                    foreach (var v in values)
+                    foreach (var v in columns.Select(i => values[i]))
                     {
                         if (v.HasValue) w.WriteNumberValue(v.Value);
                         else w.WriteNullValue();

@@ -335,7 +335,8 @@
           scale:  METRIC_BY_KEY[s.metricKey]?.scale ?? 'count',
           spanGaps: true,
           paths:  s.source.indicator ? stepped : undefined,
-          points: s.source.indicator ? { show: false } : undefined,
+          // a step line needs two moments; with one (a new test), its point is all there is
+          points: s.source.indicator ? { show: timestamps.length === 1 } : undefined,
         }))
       ],
       axes,
@@ -390,7 +391,9 @@
     if (!chart || timestamps.length === 0) { rangeEmpty = false; return }
     const [min, max] = r ? rangeBounds(r) : [timestamps[0], extentEnd]
     rangeEmpty = r != null && !timestamps.some(ts => ts >= min && ts <= max)
-    chart.setScale('x', { min, max })
+    // A test run once so far (a new one) is a single moment, which leaves the scale no width
+    // to draw its points in: half a day either side of it.
+    chart.setScale('x', max > min ? { min, max } : { min: min - 43200, max: max + 43200 })
   }
 
   /** A colour of the theme on screen (app.css), read when the chart is built. */

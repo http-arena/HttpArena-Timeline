@@ -1,0 +1,25 @@
+{
+  "data": [
+    [
+      "2026-12-09T14:26:22.0000000+00:00",
+      {
+        "rps": 957304,
+        "avg_latency_ms": 4.27,
+        "p99_latency_ms": 29.6,
+        "cpu_pct": 6378.1,
+        "memory_bytes": 1395864371,
+        "connections": 4096,
+        "threads": 64,
+        "duration_ms": 5000,
+        "pipeline": 1,
+        "bandwidth_bps": 94020000,
+        "input_bw_bps": 73950000,
+        "reconnects": 479192,
+        "status_2xx": 4786524,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0
+      }
+    ]
+  ]
+}

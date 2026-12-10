@@ -1,11 +1,12 @@
 <script lang="ts">
-  import { selectedMetrics, markMetricsTouched } from '../stores/selection'
-  import { METRIC_CONFIGS, METRIC_GROUPS, METRIC_BY_KEY, SCALE_LABEL } from '../data/metrics'
+  import { selectedMetrics, selectedTest, markMetricsTouched } from '../stores/selection'
+  import { METRIC_CONFIGS, METRIC_GROUPS, METRIC_BY_KEY, SCALE_LABEL, offersMetric } from '../data/metrics'
   import PickerPanel from './PickerPanel.svelte'
 
   let open = false
 
-  const groups = METRIC_GROUPS.map(name => ({ name, metrics: METRIC_CONFIGS.filter(m => m.group === name) }))
+  // Only what the selected test reports: uneven-con's second window, CON-1M's connections held.
+  $: groups = METRIC_GROUPS.map(name => ({ name, metrics: METRIC_CONFIGS.filter(m => m.group === name && offersMetric($selectedTest, m.key)) }))
 
   function toggle(key: string) {
     markMetricsTouched()
