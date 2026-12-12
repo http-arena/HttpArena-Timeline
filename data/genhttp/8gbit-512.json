@@ -199,6 +199,31 @@
         "target_rate": 50000,
         "rate_ratio": 0.9874
       }
+    ],
+    [
+      "2026-12-12T16:31:45.0000000+00:00",
+      {
+        "rps": 49368,
+        "avg_latency_ms": 0.10579999999999999,
+        "p99_latency_ms": 0.134,
+        "p99_9_latency_ms": 7.674,
+        "cpu_pct": 420.9,
+        "cpu_per_req_us": 91.6867,
+        "memory_bytes": 304087040,
+        "connections": 512,
+        "threads": 64,
+        "duration_ms": 5000,
+        "pipeline": 1,
+        "bandwidth_bps": 514370000,
+        "input_bw_bps": 482110000,
+        "reconnects": 0,
+        "status_2xx": 246910,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0,
+        "target_rate": 50000,
+        "rate_ratio": 0.9874
+      }
     ]
   ]
 }

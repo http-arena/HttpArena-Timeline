@@ -14,7 +14,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -32,7 +31,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -53,7 +51,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -70,7 +67,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -110,7 +106,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -132,7 +127,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -153,7 +147,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -185,7 +178,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -206,7 +198,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -227,7 +218,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -260,7 +250,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -295,7 +284,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -333,7 +321,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -358,7 +345,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -366,6 +352,7 @@
         "echo-ws-pipeline-4096",
         "echo-ws-pipeline-512",
         "fortunes-1024",
+        "json-4096",
         "json-comp-16384",
         "json-comp-4096",
         "json-h2c-1024",
@@ -374,7 +361,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -427,7 +413,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -447,7 +432,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "uneven-con-64000"
       ]
     },
@@ -466,7 +450,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -484,7 +467,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -500,7 +482,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -516,7 +497,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -553,7 +533,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -579,6 +558,7 @@
         "echo-ws-pipeline-16384",
         "echo-ws-pipeline-4096",
         "echo-ws-pipeline-512",
+        "fortunes-1024",
         "json-comp-16384",
         "json-comp-4096",
         "json-h2c-1024",
@@ -587,7 +567,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -606,7 +585,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -649,7 +627,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -691,7 +668,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -708,7 +684,6 @@
         "baseline-h3-64",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -722,8 +697,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "capra": {
@@ -744,8 +718,7 @@
         "json-comp-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "cardigan": {
@@ -801,7 +774,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -814,7 +786,6 @@
         "async-32000",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -829,7 +800,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -867,7 +837,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -893,8 +862,23 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
+      ]
+    },
+    "corten": {
+      "language": "Rust",
+      "type": "experimental",
+      "tests": [
+        "8gbit-512",
+        "async-32000",
+        "baseline-4096",
+        "connections-1m-1000000",
+        "json-comp-16384",
+        "json-comp-4096",
+        "json-tls-4096",
+        "latency-10k-1024",
+        "latency-1m-1024",
+        "limited-conn-4096"
       ]
     },
     "cpeak": {
@@ -907,14 +891,12 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "cutelyst": {
@@ -929,8 +911,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "cweb": {
@@ -951,8 +932,7 @@
         "json-comp-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "deno": {
@@ -969,7 +949,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -987,8 +966,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "doba": {
@@ -1004,7 +982,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1022,7 +999,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -1040,7 +1016,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "unary-grpc-1024",
@@ -1061,8 +1036,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "dusty": {
@@ -1074,7 +1048,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -1090,7 +1063,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1104,7 +1076,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "fortunes-1024",
         "json-comp-16384",
         "json-comp-4096",
@@ -1112,7 +1083,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1130,7 +1100,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1190,7 +1159,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1212,7 +1180,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1245,7 +1212,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1274,13 +1240,13 @@
         "async-db-1024",
         "baseline-4096",
         "fortunes-1024",
+        "json-4096",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1298,7 +1264,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1324,7 +1289,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1344,8 +1308,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "fastpysgi-wsgi": {
@@ -1360,8 +1323,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "feersum": {
@@ -1389,7 +1351,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -1426,7 +1387,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1461,7 +1421,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1481,7 +1440,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -1496,7 +1454,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024",
         "uneven-con-64000"
       ]
@@ -1511,14 +1468,12 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1537,7 +1492,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1572,7 +1526,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1596,8 +1549,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "fletch": {
@@ -1613,8 +1565,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "fnet-h1": {
@@ -1631,7 +1582,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1663,7 +1613,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -1685,7 +1634,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -1702,7 +1650,6 @@
         "async-32000",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
@@ -1719,7 +1666,6 @@
         "async-32000",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
@@ -1750,7 +1696,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1769,8 +1714,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
-        "connections-5m-5000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -1787,7 +1730,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -1820,7 +1762,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64"
@@ -1848,7 +1789,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1874,7 +1814,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1886,13 +1825,13 @@
         "async-32000",
         "async-db-1024",
         "baseline-4096",
+        "json-4096",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024",
         "uneven-con-64000"
       ]
@@ -1911,7 +1850,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -1937,7 +1875,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -1973,7 +1910,6 @@
         "baseline-h2-256",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
       ]
@@ -1995,7 +1931,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64"
@@ -2013,8 +1948,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "hapi": {
@@ -2029,8 +1963,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "hapi-tuned": {
@@ -2046,8 +1979,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "helidon-production": {
@@ -2079,7 +2011,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -2119,7 +2050,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -2138,7 +2068,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -2152,8 +2081,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "hidi": {
@@ -2197,10 +2125,27 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
+      ]
+    },
+    "honig": {
+      "language": "Rust",
+      "type": "emerging",
+      "tests": [
+        "8gbit-512",
+        "async-32000",
+        "async-db-1024",
+        "baseline-4096",
+        "connections-1m-1000000",
+        "fortunes-1024",
+        "json-comp-16384",
+        "json-comp-4096",
+        "json-tls-4096",
+        "latency-10k-1024",
+        "latency-1m-1024",
+        "limited-conn-4096"
       ]
     },
     "hono-bun": {
@@ -2218,7 +2163,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -2234,8 +2178,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "http-kit": {
@@ -2256,8 +2199,7 @@
         "json-comp-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "http.jl": {
@@ -2273,8 +2215,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "http4k": {
@@ -2289,8 +2230,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "http4s": {
@@ -2305,8 +2245,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "httparena-io_uring": {
@@ -2339,8 +2278,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "hyper": {
@@ -2353,7 +2291,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
       ]
@@ -2374,7 +2311,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -2394,8 +2330,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "ioxide": {
@@ -2414,7 +2349,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2470,7 +2404,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2487,8 +2420,7 @@
         "fortunes-1024",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "koa": {
@@ -2503,8 +2435,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "kron": {
@@ -2562,7 +2493,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2587,8 +2517,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "ktor-kronos-native": {
@@ -2607,8 +2536,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "ktor-tuned": {
@@ -2640,7 +2568,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2655,14 +2582,12 @@
         "async-32000",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "lapis": {
@@ -2676,8 +2601,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "libreactorng": {
@@ -2687,8 +2611,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "libuvcpp": {
@@ -2706,7 +2629,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -2715,6 +2637,7 @@
         "echo-ws-pipeline-16384",
         "echo-ws-pipeline-4096",
         "echo-ws-pipeline-512",
+        "fortunes-1024",
         "gateway-64-1024",
         "gateway-64-512",
         "gateway-h3-256",
@@ -2727,7 +2650,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -2764,7 +2686,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -2781,8 +2702,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "micronaut": {
@@ -2797,8 +2717,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "micronaut-production": {
@@ -2832,7 +2751,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2871,7 +2789,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -2885,8 +2802,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "minima-ws": {
@@ -2923,7 +2839,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -2964,7 +2879,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3009,8 +2923,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "mongoose": {
@@ -3049,7 +2962,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -3071,7 +2983,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -3092,9 +3003,12 @@
         "baseline-h2c-1024",
         "baseline-h2c-256",
         "baseline-h2c-4096",
+        "connections-1m-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
+        "echo-ws-limited-4096",
+        "echo-ws-limited-512",
         "echo-ws-pipeline-16384",
         "echo-ws-pipeline-4096",
         "echo-ws-pipeline-512",
@@ -3107,10 +3021,14 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
-        "static-tls-1024"
+        "static-tls-1024",
+        "unary-grpc-1024",
+        "unary-grpc-256",
+        "unary-grpc-tls-1024",
+        "unary-grpc-tls-256",
+        "uneven-con-64000"
       ]
     },
     "mq-bridge-py": {
@@ -3118,7 +3036,34 @@
       "type": "emerging",
       "tests": [
         "8gbit-512",
-        "async-db-1024",
+        "async-32000",
+        "baseline-4096",
+        "baseline-h2-1024",
+        "baseline-h2-256",
+        "baseline-h2c-1024",
+        "baseline-h2c-256",
+        "baseline-h2c-4096",
+        "connections-1m-1000000",
+        "fortunes-1024",
+        "json-comp-16384",
+        "json-comp-4096",
+        "json-h2c-1024",
+        "json-h2c-4096",
+        "json-tls-4096",
+        "latency-10k-1024",
+        "latency-1m-1024",
+        "limited-conn-4096",
+        "static-h2-1024",
+        "static-h2-256",
+        "static-tls-1024"
+      ]
+    },
+    "muro-http": {
+      "language": "muro",
+      "type": "experimental",
+      "tuned": true,
+      "tests": [
+        "8gbit-512",
         "baseline-4096",
         "baseline-h2-1024",
         "baseline-h2-256",
@@ -3130,10 +3075,7 @@
         "json-h2c-1024",
         "json-h2c-4096",
         "json-tls-4096",
-        "latency-10k-1024",
-        "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -3153,7 +3095,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -3170,7 +3111,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3196,8 +3136,7 @@
         "echo-ws-pipeline-512",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "neton": {
@@ -3222,7 +3161,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -3243,7 +3181,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3265,7 +3202,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -3298,7 +3234,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "unary-grpc-1024",
@@ -3322,7 +3257,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024",
         "uneven-con-64000"
       ]
@@ -3339,8 +3273,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "ntex": {
@@ -3357,7 +3290,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -3375,7 +3307,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -3406,7 +3337,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3427,8 +3357,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "orisha-uring": {
@@ -3441,8 +3370,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "oxpecker": {
@@ -3468,7 +3396,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3489,7 +3416,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -3507,7 +3433,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -3541,7 +3466,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -3569,7 +3493,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
       ]
@@ -3591,7 +3514,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64"
@@ -3631,7 +3553,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -3652,8 +3573,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "proa": {
@@ -3672,7 +3592,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -3690,7 +3609,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3725,7 +3643,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3757,7 +3674,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -3788,7 +3704,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -3814,8 +3729,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rack-iodine": {
@@ -3825,8 +3739,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rack-puma": {
@@ -3839,8 +3752,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rage": {
@@ -3854,8 +3766,7 @@
         "json-comp-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rails": {
@@ -3871,8 +3782,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rama": {
@@ -3903,7 +3813,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -3962,8 +3871,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "ring-jetty9-adapter": {
@@ -3994,7 +3902,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -4047,7 +3954,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -4064,8 +3970,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "rocket": {
@@ -4080,8 +3985,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "roda": {
@@ -4096,7 +4000,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4128,11 +4031,9 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "salvo": {
@@ -4162,8 +4063,7 @@
         "json-comp-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "sark": {
@@ -4190,7 +4090,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4203,7 +4102,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "fortunes-1024",
         "json-comp-16384",
         "json-comp-4096",
@@ -4211,8 +4109,8 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
-        "static-tls-1024"
+        "static-tls-1024",
+        "uneven-con-64000"
       ]
     },
     "simplew": {
@@ -4235,7 +4133,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4260,7 +4157,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4278,7 +4174,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4296,8 +4191,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "slimeweb": {
@@ -4313,8 +4207,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "sober": {
@@ -4331,7 +4224,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-h2c-1024",
@@ -4340,7 +4232,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
       ]
@@ -4357,8 +4248,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "spliffy": {
@@ -4384,7 +4274,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4404,7 +4293,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -4424,7 +4312,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4444,7 +4331,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "fortunes-1024",
         "json-comp-16384",
         "json-comp-4096",
@@ -4454,7 +4340,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -4470,8 +4355,7 @@
       "type": "experimental",
       "tests": [
         "baseline-4096",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "swoole": {
@@ -4497,7 +4381,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -4520,7 +4403,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
       ]
@@ -4559,7 +4441,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -4580,15 +4461,26 @@
         "async-32000",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
+      ]
+    },
+    "tinystruct": {
+      "language": "Java",
+      "type": "emerging",
+      "tests": [
+        "async-32000",
+        "baseline-4096",
+        "connections-1m-1000000",
+        "json-tls-4096",
+        "latency-10k-1024",
+        "latency-1m-1024",
+        "limited-conn-4096"
       ]
     },
     "tokio": {
@@ -4599,8 +4491,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "tokio-uring": {
@@ -4610,8 +4501,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "tokio-uring-ws": {
@@ -4662,8 +4552,7 @@
         "json-comp-16384",
         "json-comp-4096",
         "json-tls-4096",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "trillium": {
@@ -4701,7 +4590,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -4750,7 +4638,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-h2-1024",
@@ -4785,9 +4672,28 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256"
+      ]
+    },
+    "uio-http1": {
+      "language": "Go",
+      "type": "experimental",
+      "tests": [
+        "8gbit-512",
+        "async-32000",
+        "async-db-1024",
+        "baseline-4096",
+        "connections-1m-1000000",
+        "fortunes-1024",
+        "json-comp-16384",
+        "json-comp-4096",
+        "json-tls-4096",
+        "latency-10k-1024",
+        "latency-1m-1024",
+        "limited-conn-4096",
+        "static-tls-1024",
+        "uneven-con-64000"
       ]
     },
     "uio-ws": {
@@ -4820,7 +4726,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -4837,8 +4742,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "uvicorn": {
@@ -4853,8 +4757,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "uwebzockets": {
@@ -4881,8 +4784,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "valk": {
@@ -4900,7 +4802,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -4918,7 +4819,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -4926,7 +4826,8 @@
         "unary-grpc-1024",
         "unary-grpc-256",
         "unary-grpc-tls-1024",
-        "unary-grpc-tls-256"
+        "unary-grpc-tls-256",
+        "uneven-con-64000"
       ]
     },
     "vanilla-epoll": {
@@ -4961,7 +4862,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "production-stack-1024",
         "production-stack-256",
         "static-tls-1024",
@@ -4984,7 +4884,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -5000,7 +4899,6 @@
         "baseline-h2c-4096",
         "latency-10k-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024"
@@ -5021,7 +4919,6 @@
         "json-h2c-4096",
         "json-tls-4096",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -5057,7 +4954,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -5097,7 +4993,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -5120,8 +5015,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "vertx": {
@@ -5133,7 +5027,6 @@
         "async-db-1024",
         "baseline-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "json-comp-16384",
         "json-comp-4096",
         "json-h2c-1024",
@@ -5142,7 +5035,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -5163,7 +5055,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -5179,8 +5070,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "viltrum": {
@@ -5198,7 +5088,6 @@
         "baseline-h2c-4096",
         "baseline-h3-64",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -5216,7 +5105,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -5232,8 +5120,7 @@
       "type": "infrastructure",
       "tests": [
         "baseline-4096",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "wastnet": {
@@ -5250,7 +5137,6 @@
         "baseline-h2c-256",
         "baseline-h2c-4096",
         "connections-1m-1000000",
-        "connections-1m-tls-1000000",
         "echo-ws-16384",
         "echo-ws-4096",
         "echo-ws-512",
@@ -5268,7 +5154,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-tls-1024",
@@ -5290,8 +5175,7 @@
         "json-tls-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "wtx": {
@@ -5326,8 +5210,7 @@
         "baseline-4096",
         "latency-10k-1024",
         "latency-1m-1024",
-        "limited-conn-4096",
-        "pipelined-4096"
+        "limited-conn-4096"
       ]
     },
     "zinc": {
@@ -5351,7 +5234,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-tls-1024"
       ]
     },
@@ -5383,7 +5265,6 @@
         "latency-10k-1024",
         "latency-1m-1024",
         "limited-conn-4096",
-        "pipelined-4096",
         "static-h2-1024",
         "static-h2-256",
         "static-h3-64",
@@ -5407,8 +5288,6 @@
     "baseline-h2c-4096",
     "baseline-h3-64",
     "connections-1m-1000000",
-    "connections-1m-tls-1000000",
-    "connections-5m-5000000",
     "echo-ws-16384",
     "echo-ws-4096",
     "echo-ws-512",
@@ -5422,6 +5301,7 @@
     "gateway-64-512",
     "gateway-h3-256",
     "gateway-h3-64",
+    "json-4096",
     "json-comp-16384",
     "json-comp-4096",
     "json-h2c-1024",
@@ -5430,7 +5310,6 @@
     "latency-10k-1024",
     "latency-1m-1024",
     "limited-conn-4096",
-    "pipelined-4096",
     "production-stack-1024",
     "production-stack-256",
     "static-h2-1024",
@@ -5547,6 +5426,11 @@
       "key": "mojo",
       "label": "Mojo",
       "language": "Mojo"
+    },
+    {
+      "key": "muro",
+      "label": "muro",
+      "language": "muro"
     },
     {
       "key": "ocaml",
