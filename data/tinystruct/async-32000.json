@@ -41,6 +41,48 @@
         "status_4xx": 0,
         "status_5xx": 0
       }
+    ],
+    [
+      "2026-12-17T10:51:49.0000000+00:00",
+      {
+        "rps": 1964662,
+        "avg_latency_ms": 16.29,
+        "p99_latency_ms": 31.4,
+        "cpu_pct": 6396.9,
+        "memory_bytes": 5261334937,
+        "connections": 32000,
+        "threads": 64,
+        "duration_ms": 5000,
+        "pipeline": 1,
+        "bandwidth_bps": 273490000,
+        "input_bw_bps": 89940000,
+        "reconnects": 0,
+        "status_2xx": 19646622,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0
+      }
+    ],
+    [
+      "2026-12-17T20:11:37.0000000+00:00",
+      {
+        "rps": 2195788,
+        "avg_latency_ms": 14.57,
+        "p99_latency_ms": 24.6,
+        "cpu_pct": 6206.4,
+        "memory_bytes": 4831838208,
+        "connections": 32000,
+        "threads": 64,
+        "duration_ms": 5000,
+        "pipeline": 1,
+        "bandwidth_bps": 305660000,
+        "input_bw_bps": 100520000,
+        "reconnects": 0,
+        "status_2xx": 21957887,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0
+      }
     ]
   ]
 }

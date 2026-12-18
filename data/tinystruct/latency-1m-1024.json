@@ -47,6 +47,54 @@
         "target_rate": 1000000,
         "rate_ratio": 0.9976
       }
+    ],
+    [
+      "2026-12-17T10:51:49.0000000+00:00",
+      {
+        "rps": 997684,
+        "avg_latency_ms": 0.1392,
+        "p99_latency_ms": 0.215,
+        "p99_9_latency_ms": 12.884,
+        "cpu_pct": 3253.9,
+        "cpu_per_req_us": 29.3784,
+        "memory_bytes": 6549825126,
+        "connections": 1024,
+        "threads": 64,
+        "duration_ms": 20000,
+        "pipeline": 1,
+        "bandwidth_bps": 144660000,
+        "reconnects": 0,
+        "status_2xx": 19957781,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0,
+        "target_rate": 1000000,
+        "rate_ratio": 0.9977
+      }
+    ],
+    [
+      "2026-12-17T20:11:37.0000000+00:00",
+      {
+        "rps": 997341,
+        "avg_latency_ms": 0.1419,
+        "p99_latency_ms": 0.234,
+        "p99_9_latency_ms": 10.812,
+        "cpu_pct": 3176.6,
+        "cpu_per_req_us": 28.7606,
+        "memory_bytes": 4617089843,
+        "connections": 1024,
+        "threads": 64,
+        "duration_ms": 20000,
+        "pipeline": 1,
+        "bandwidth_bps": 144610000,
+        "reconnects": 0,
+        "status_2xx": 19953970,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0,
+        "target_rate": 1000000,
+        "rate_ratio": 0.9973
+      }
     ]
   ]
 }
