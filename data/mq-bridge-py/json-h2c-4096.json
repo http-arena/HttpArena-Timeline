@@ -159,6 +159,26 @@
         "status_4xx": 0,
         "status_5xx": 0
       }
+    ],
+    [
+      "2026-12-18T11:22:53.0000000+00:00",
+      {
+        "rps": 335124,
+        "avg_latency_ms": 362.47,
+        "p99_latency_ms": 512.94,
+        "cpu_pct": 6379.3,
+        "memory_bytes": 6764573491,
+        "connections": 4096,
+        "threads": 64,
+        "duration_ms": 5100,
+        "pipeline": 1,
+        "bandwidth_bps": 1130000000,
+        "reconnects": 0,
+        "status_2xx": 1709140,
+        "status_3xx": 0,
+        "status_4xx": 0,
+        "status_5xx": 0
+      }
     ]
   ]
 }
